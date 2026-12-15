@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "promotion": {
+    "id": "independent-pennant",
+    "title": "独立ペナント",
+    "description": "選手を発掘し、チームを育て、上のリーグへ。",
+    "appStoreId": "6839121004",
+    "banner": true,
+    "popup": true
+  },
+  "roadOpenings": [
+    {
+      "periodStart": "2026-12-16",
+      "title": "カジノ上陸編 開幕！",
+      "body": "シーズンロードでカジノチケットを手に入れ、能力SSを目指そう。"
+    }
+  ]
+}
